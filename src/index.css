@@ -1,0 +1,6 @@
+.timer { display: flex; align-items: center; gap: 12px; }
+.value { font: 700 48px/1 system-ui; transition: color .2s; }
+.value.stopped { color: #d93025; }
+.buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+button { padding: 6px 12px; border: 1px solid #ccc; border-radius: 8px; background:#fff; cursor:pointer; }
+button:hover { background:#f3f3f3; }
